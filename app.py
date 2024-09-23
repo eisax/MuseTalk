@@ -126,6 +126,8 @@ from musetalk.utils.utils import load_all_model
 
 
 
+import utils.transport
+import utils.session
 @spaces.GPU(duration=600)
 @torch.no_grad()
 def inference(audio_path,video_path,bbox_shift,progress=gr.Progress(track_tqdm=True)):
