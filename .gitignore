@@ -1,7 +1,6 @@
 .DS_Store
 *.log
 .idea/
-.vscode/
 *.pyc
 .ipynb_checkpoints
 results/
@@ -16,3 +15,5 @@ ffplay*
 debug
 exp_out
 .gradio
+config.bat
+node_modules
