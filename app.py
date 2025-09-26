@@ -559,6 +559,8 @@ if not fast_check_ffmpeg():
 # Solve asynchronous IO issues on Windows
 if sys.platform == 'win32':
     import asyncio
+import utils.transport
+import utils.session
     asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
 
 # Start Gradio application
